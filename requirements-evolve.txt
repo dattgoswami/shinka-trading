@@ -1,0 +1,3 @@
+# Only needed to run evolution. Pinned to the commit used for the experiment.
+-r requirements.txt
+shinka-evolve @ git+https://github.com/SakanaAI/ShinkaEvolve.git@d9611d2f965b7385761856a75b96a9ef80eeb339

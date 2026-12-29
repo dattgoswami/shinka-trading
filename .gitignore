@@ -1,0 +1,14 @@
+# Price data comes from download_data.py. Only its checksums are tracked.
+data/*
+!data/MANIFEST.sha256
+
+# Evolution and evaluation output
+/results/
+/HOLDOUT.md
+/HOLDOUT.md.json
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
